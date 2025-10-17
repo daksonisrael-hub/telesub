@@ -1,4 +1,3 @@
-
 ## Overview
 
 TeleSub is a blockchain-based telecare subscription system that enables continuous remote monitoring services using subscription tokens. The system allows healthcare providers to offer tiered monitoring services while patients can purchase and manage their subscriptions transparently on the blockchain.
